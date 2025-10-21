@@ -1,0 +1,21 @@
+{
+	"name": "@price-intel/worker",
+	"version": "0.1.0",
+	"private": true,
+	"type": "commonjs",
+	"scripts": {
+		"build": "tsc -p tsconfig.json",
+		"dev": "ts-node src/main.ts --model",
+		"start": "node dist/main.js --model"
+	},
+	"dependencies": {
+		"@price-intel/shared": "file:../shared",
+		"playwright": "^1.47.2",
+		"xlsx": "^0.18.5"
+	},
+	"devDependencies": {
+		"@types/node": "^22.5.4",
+		"ts-node": "^10.9.2",
+		"typescript": "^5.5.4"
+	}
+}

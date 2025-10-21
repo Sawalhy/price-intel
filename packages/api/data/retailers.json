@@ -1,0 +1,44 @@
+[
+	{
+		"id": 10,
+		"name": "Noon",
+		"baseUrl": "www.noon.com",
+		"actions": [],
+		"selectors": {
+			"price": [
+				{
+					"sel": "span[class*=\"PriceOfferV2_priceNowText__\"]",
+					"attr": "text"
+				}
+			]
+		}
+	},
+	{
+		"id": 11,
+		"name": "BTech",
+		"baseUrl": "www.btech.com",
+		"actions": [],
+		"selectors": {
+			"price": [
+				{
+					"sel": ".items-baseline > .text-medium.font-semibold",
+					"attr": "text"
+				}
+			]
+		}
+	},
+	{
+		"id": 12,
+		"name": "Amazon Egypt",
+		"baseUrl": "www.amazon.eg",
+		"actions": [],
+		"selectors": {
+			"price": [
+				{
+					"sel": ".a-price-whole",
+					"attr": "text"
+				}
+			]
+		}
+	}
+]

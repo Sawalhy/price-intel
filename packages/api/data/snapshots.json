@@ -1,0 +1,59 @@
+{
+	"1": {
+		"modelId": 1,
+		"model": "UA55DUE800UXEG",
+		"latestRunId": 101,
+		"latestRunAt": "2025-10-05T15:00:12.000Z",
+		"rows": [
+			{
+				"retailerId": 10,
+				"retailer": "Noon",
+				"priceText": "EGP 23,999",
+				"priceNumeric": 23999,
+				"currency": "EGP",
+				"observedAt": "2025-10-05T15:00:12.000Z"
+			},
+			{
+				"retailerId": 11,
+				"retailer": "Carrefour",
+				"priceText": "EGP 24,499",
+				"priceNumeric": 24499,
+				"currency": "EGP",
+				"observedAt": "2025-10-05T14:58:09.000Z"
+			},
+			{
+				"retailerId": 12,
+				"retailer": "Other",
+				"priceText": null,
+				"priceNumeric": null,
+				"currency": null,
+				"observedAt": null,
+				"note": "selector miss"
+			}
+		]
+	},
+	"2": {
+		"modelId": 2,
+		"model": "QHCT12N-708F",
+		"latestRunId": 88,
+		"latestRunAt": "2025-10-04T22:01:02.000Z",
+		"rows": [
+			{
+				"retailerId": 20,
+				"retailer": "RetailerA",
+				"priceText": "EGP 18,250",
+				"priceNumeric": 18250,
+				"currency": "EGP",
+				"observedAt": "2025-10-04T22:01:02.000Z"
+			},
+			{
+				"retailerId": 21,
+				"retailer": "RetailerB",
+				"priceText": "EGP 18,250",
+				"priceNumeric": 18250,
+				"currency": "EGP",
+				"observedAt": "2025-10-04T22:02:09.000Z"
+			}
+		]
+	}
+}

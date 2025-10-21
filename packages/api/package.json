@@ -1,0 +1,21 @@
+{
+	"name": "@price-intel/api",
+	"version": "0.1.0",
+	"private": true,
+	"type": "commonjs",
+	"scripts": {
+		"dev": "ts-node src/index.ts",
+		"build": "tsc -p tsconfig.json",
+		"start": "node dist/index.js"
+	},
+	"dependencies": {
+		"@price-intel/shared": "file:../shared",
+		"fastify": "^4.28.1",
+		"@fastify/cors": "^8.4.0"
+	},
+	"devDependencies": {
+		"@types/node": "^22.5.4",
+		"ts-node": "^10.9.2",
+		"typescript": "^5.5.4"
+	}
+}

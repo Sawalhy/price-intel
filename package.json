@@ -1,0 +1,14 @@
+{
+	"name": "price-intel",
+	"private": true,
+	"workspaces": [
+		"packages/*"
+	],
+	"scripts": {
+		"build": "npm run build -w @price-intel/shared && npm run build -w @price-intel/worker && npm run build -w @price-intel/api && npm run build -w @price-intel/web",
+		"dev:worker": "npm run build -w @price-intel/shared && npm run dev -w @price-intel/worker",
+		"dev:api": "npm run dev -w @price-intel/api",
+		"dev:web": "npm run dev -w @price-intel/web",
+		"playwright:install": "npx playwright install"
+	}
+}
